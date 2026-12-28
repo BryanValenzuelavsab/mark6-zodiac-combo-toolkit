@@ -1,0 +1,12 @@
+{
+  "name": "mark6-zodiac-combo-toolkit",
+  "version": "2026.12.0",
+  "type": "module",
+  "description": "Open-source Mark 6 (HK/Macau) 49-number lunar zodiac dataset (2025-2028) and combinatorics/rebate math helpers",
+  "license": "MIT",
+  "homepage": "https://808008080.xyz/tools",
+  "exports": {
+    "./zodiac": "./src/zodiac.mjs",
+    "./combo": "./src/combo-rebate.mjs"
+  }
+}
